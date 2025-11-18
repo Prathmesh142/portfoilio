@@ -1,0 +1,198 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background: radial-gradient(ellipse at bottom, #1b2735 0%, #090a0f 15%);
+    min-height: 100vh;
+}
+.star-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -1;
+}
+.star {
+    position: absolute;
+    background: white;
+    border-radius: 50%;
+    opacity: 0.8;
+    animation: twinkle linear infinite;
+}
+@keyframes twinkle {
+    0% { opacity: 0.2; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.4); }
+    100% { opacity: 0.2; transform: scale(1); }
+}
+/* HEADER SECTION */
+.header{
+    background-color: #210c3f;
+    box-shadow: 0 0 10px 2px #fff;
+
+}
+.header .navbar ul{
+    list-style :none;
+    display:flex;
+    justify-content: flex-end;
+    padding:2%;
+    box-shadow: #fff;
+}
+.header .navbar ul li{
+    margin: 0 15px;
+}
+.header .navbar ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+.header .navbar ul li a:hover{
+    color: #ff4081;
+    box-shadow: #fff 0px 1px 0px 0px;
+}
+.header .navbar .logo{
+    float: left;
+    width: 70px;
+    height: 70px;
+    margin:5PX 20PX;
+    margin-right: auto;
+    border-radius: 50%;
+}
+/* INTRODUCTION */
+.main{
+    padding: 50px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.main .image img{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background-color: #fff;
+    box-shadow: 0 0 15px 5px #ff4081;
+    margin-right: 50px;
+}
+.main .intro h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 36px;
+    color:#fff;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px rgba(255, 64, 129, 0.8);
+}
+.main .intro p{
+    font-size: 24px;
+    word-wrap: break-word;
+    color: #ffffff;
+    text-shadow: 1px 1px rgba(255, 255, 255, 0.616);
+}
+.main .intro h2{
+    font-size: 28px;
+    margin-top: 10px;
+    color: #dec1c7;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px rgba(255, 64, 129, 0.3);
+}
+.main .intro .buttons{
+    margin-top: 20px;
+}
+.main .intro .contact{
+    margin: 5px;
+    padding: 9px 5px;
+    background-color: #ff4080a9;
+    border-radius: 9px;
+}
+.main .intro .projects{
+    margin: 5px;
+    padding: 8px 5px;
+    border-radius: 9px;
+    background-color: transparent;
+    border: #d7d2d3 2px solid;
+}
+.main .intro .buttons .contact a{
+    font-weight: bold;
+    text-decoration: none;
+    color:#fff
+}
+.main .intro .buttons .projects a{
+    font-weight: bold;
+    text-decoration: none;
+    color:#d7d2d3;
+}
+.main .intro .buttons .contact:hover{
+    background-color: transparent;
+}
+.main .intro .buttons .projects:hover{
+    background-color: #d7d2d3;
+}
+.main .intro .buttons .projects:hover a{
+    color: #210c3f;
+}
+/* SKILLS SECTION */
+.skills{
+    background-color: transparent;
+    padding: 50px;
+    color: white;
+    text-align: center;
+}
+
+.skill-container{
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 1200px;
+}
+.skill-card{
+    font-basis: 250px;
+    border-radius: 10px;
+    margin: 10px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.skill-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(255, 64, 129, 0.5);
+}
+.skill-card i{
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+.skill-card #html{
+    color: #e34c26;
+}
+.skill-card #css{
+    color: #264de4;
+}
+.skill-card h2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.skill-card p{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+}
+/* RESUME */
+.resume{
+    text-align: center;
+    font-size: 30px;
+}
+.resume a{
+    text-decoration: none;
+    color: #dec1c7;
+    text-shadow: 1px 2px #ff4081;
+}
+.resume a:hover{
+    color:wheat;
+}

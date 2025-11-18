@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div class="star-container"></div>
+    <div class="header">
+       <div class="navbar">
+        <img src="logo.png" alt="Prathmesh Logo" class="logo">
+         <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#home">Skills</a></li>
+            <li><a href="#home">Projects</a></li>
+        </ul>
+       </div>
+    </div>
+
+    <div class="main">
+        <div class="image">
+            <img src="" alt="">
+        </div>
+        <div class="intro">
+            <h1>Hello, I'm Prathmesh</h1>
+            <h2>Web Developer</h2>
+            <p>I’m a passionate Web Developer specializing in creating modern, responsive, and user-friendly websites.</p>
+            <div class="buttons">
+                <button class="contact"><a href="#">get in touch</a></button>
+                <button class="projects"><a href="">Browse Projects</a></button>
+            </div>
+        </div>
+    </div>
+    <div class="skills">
+        <h1>My Skills</h1>
+        <div class="skill-container">
+            <div class="skill-card">
+                 <i class="fa-brands fa-html5" id="html"></i>
+                <h2>HTML</h2>
+                <p>Semantic Structure,SEO-friendly</p>
+            </div>
+            <div class="skill-card">
+                <i class="fa-brands fa-css3" id="css"></i>
+                <h2>CSS</h2>
+                <p>responsive layouts, animations and flexbox, grid</p>
+            </div>
+            <div class="skill-card">
+                <i class="fa-brands fab fab fa-js-square" id="js"></i>
+                <h2>JS&React.JS</h2>
+                <p>DOM manipulation, api handling</p>
+            </div>
+            <div class="skill-card">
+                <i class="fa-brands fab fa-php" id="php"></i>
+                <h2>PHP</h2>
+                <p>beckend logic, database handling </p>
+            </div>
+            <div class="skill-card">
+                <i class="fa-brands fa-python" id="python"></i>
+                <h2>Python</h2>
+                <p></p>
+            </div>
+            <div class="skill-card">
+                <i class="fa-brands fa-microsoft" id="aspnet"></i>
+                <h2>Asp.Net</h2>
+                <p>MVC arcitechture, razor page & backend development</p>
+            </div>
+        </div>
+    </div>
+    <div class="resume">
+        <a href="#resume">download my resume</a>
+    </div>
+    <div class="footer">
+        
+    </div>
+   <script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const starContainer = document.querySelector(".star-container");
+
+        for (let i = 0; i < 150; i++) {
+            const star = document.createElement("div");
+            star.classList.add("star");
+
+            let size = Math.random() * 3 + 1;   // 1px to 4px
+            star.style.width = `${size}px`;
+            star.style.height = `${size}px`;
+
+            star.style.top = `${Math.random() * 100}vh`;
+            star.style.left = `${Math.random() * 100}vw`;
+
+            star.style.animationDuration = `${Math.random() * 3 + 2}s`;
+
+            starContainer.appendChild(star);
+        }
+    });
+</script>
+</body>
+</html>
